@@ -4,6 +4,18 @@
 1. [Cómo colaborar en wiki eneboo](https://github.com/Miguel-J/facturascripts-doc/wiki/%5BEneboo-Standard%5D-C%C3%B3mo-colaborar)
 
 ---
+
+
+##### Lenguajes de programación:
+1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
+1. [Lenguajes de programación: CONTROL-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-CONTROL)
+1. [Lenguajes de programación: MODEL-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-MODEL)
+1. [Lenguajes de programación: VIEW-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-VIEW)
+1. [Lenguajes de programación: EXTRA-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-EXTRA)
+
+
+---
+
 #### INSTALACION:
 1. [Instalación en windows con MySQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalaci%C3%B3n-en-windows-con-MySQL)
 1. [Instalación en windows con PostgreSQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalacion-en-windows-con-PostgreSQL)
@@ -53,16 +65,6 @@
 
 ---
 
-##### Lenguajes de programación:
-1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
-1. [Lenguajes de programación: FORMS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-FORMS)
-1. [Lenguajes de programación: QUERIES-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-QUERIES)
-1. [Lenguajes de programación: REPORTS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-REPORTS)
-1. [Lenguajes de programación: SCRIPTS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-SCRIPTS)
-1. [Lenguajes de programación: TABLES-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-TABLES)
-1. [Lenguajes de programación: VIEW-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-VIEW)
-
----
 ##### Herramientas de apoyo:
 1. [GITHUB-Como instalarlo y usarlo-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/GITHUB-COMO-INSTALARLO-Y-USARLO)
 1. [GITHUB-Como sincronizar dos Repos-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/GITHUB-COMO-SINCRONIZAR-DOS-REPOSITORIOS)
