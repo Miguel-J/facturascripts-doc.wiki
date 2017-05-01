@@ -18,7 +18,6 @@
 1. [Introducción General Eneboo](https://github.com/Miguel-J/eneboo/wiki/%5BEneboo-Standard%5D-Introducci%C3%B3n)
 1. [Primeros pasos-ABANQ](https://github.com/Miguel-J/eneboo/wiki/Primeros-pasos-(sacado-de-ABANQ))
 1. [Primeros pasos-ENEBOO](https://github.com/Miguel-J/eneboo/wiki/%5BEneboo-Standard%5D-Primeros-pasos)
-1. [Manual para Hoteles-ISOLIX](https://github.com/Miguel-J/eneboo/wiki/Manual-para-Hoteles-ISOLIX)
 
 ##### Informes Jasper:
 1. [Diseños de Impresión e informes. INSTALAR el enlace a Jasper Reports]( https://github.com/Miguel-J/eneboo/wiki/Dise%C3%B1os-de-Impresi%C3%B3n-e-informes.-Instalar-el-enlace-a-Jasper-Reports)
@@ -47,15 +46,13 @@
 1. [FACTURASCRIPTS y ENEBOO Arreglos varios : tipos MySQL, claves externas base de datos, etc-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/FACTURASCRIPTS-y-ENEBOO--Arreglos-varios-:-tipos-MySQL,-claves-externas-base-de-datos,-etc)
 
 ---
+
 #### PARA LA PROGRAMACION:
 
-##### Eneboo-Tools (personalizar Eneboo):
 1. [Diseños de Impresión e informes: Añadir las extensiones Jasper-Reports a Eneboo](https://github.com/Miguel-J/eneboo/wiki/eneboo-reports)
-1. [extraer una extensión de un paquete que contiene muchas extensiones.-AULLA](https://github.com/Miguel-J/eneboo/wiki/Receta-para-extraer-una-extensi%C3%B3n-de-un-paquete--que-contiene-muchas-extensiones)
-1. [Documentar extensiones-GESTIWEB](https://github.com/Miguel-J/eneboo/wiki/Documentar-extensiones-en-Eneboo-(GESTIWEB))
-1. [EXTENSIONES-agrupadas-por-tipos-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/EXTENSIONES-agrupadas-por-tipos)
 
 ---
+
 ##### Lenguajes de programación:
 1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
 1. [Lenguajes de programación: FORMS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-FORMS)
