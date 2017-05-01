@@ -60,7 +60,7 @@
 1. [Lenguajes de programación: REPORTS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-REPORTS)
 1. [Lenguajes de programación: SCRIPTS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-SCRIPTS)
 1. [Lenguajes de programación: TABLES-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-TABLES)
-1. [Lenguajes de programación: TRANSLATIONS-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Lenguajes-de-programaci%C3%B3n.-TRANSLATIONS)
+1. [Lenguajes de programación: VIEW-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-VIEW)
 
 ---
 ##### Herramientas de apoyo:
