@@ -8,6 +8,6 @@
 Códigos php INTRO:
 -----------------------------
 
-**NOTA - ATENCIÓN - PAGINA EN REVISIÓN : 
+* **NOTA - ATENCIÓN - PAGINA EN REVISIÓN** : 
 
-* 
+* cont
