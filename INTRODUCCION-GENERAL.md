@@ -1,3 +1,10 @@
+* CREADO POR: miguelajsmaps@gmail.com en https://github.com/Miguel-J/facturascripts-doc/wiki
+* EDITADO POR: miguelajsmaps@gmail.com en https://github.com/Miguel-J/facturascripts-doc/wiki
+* ULTIMA ACTUALIZACIÓN: 01 de mayo de 2017
+* [Para imprimir esta pagina en PDF PULSAR AQUI](https://gitprint.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-VIEW)
+
+----
+
 Sacado el 10-mayo-2017 de:
 
 https://www.facturascripts.com/documentacion
@@ -7,7 +14,10 @@ https://www.facturascripts.com/documentacion
 
 El archivo config.php es el que le dice a FacturaScripts como conectar a la base de datos, además de otros parámetros como: configuración de memcaché, nombre del directorio temporal, caducidad de las cookies y número de elementos en pantalla por defecto...
 
-Abanq / Eneboo
+
+#### 1. Abanq / Eneboo
+
+* https://github.com/Miguel-J/facturascripts-doc/wiki/Incompatibilidades-Eneboo-Facturascripts
 
 FacturaScripts es compatible con la base de datos de FacturaLux y sus derivados (Abanq y Eneboo). Pero la compatibilidad es solamente con los datos, no con las personalizaciones. Es decir, si ha añadido nuevos formularios o campos en Eneboo, no los va a ver en FacturaScripts.
 
