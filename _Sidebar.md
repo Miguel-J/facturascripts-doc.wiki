@@ -7,6 +7,8 @@
 
 1. [INTRODUCCION-GENERAL](https://github.com/Miguel-J/facturascripts-doc/wiki/INTRODUCCION-GENERAL)
 
+1. [Incompatibilidades Eneboo-Facturascripts](https://github.com/Miguel-J/facturascripts-doc/wiki/Incompatibilidades-Eneboo-Facturascripts)
+
 ##### Lenguajes de programación:
 1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
 1. [Lenguajes de programación: CONTROL-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-CONTROL)
