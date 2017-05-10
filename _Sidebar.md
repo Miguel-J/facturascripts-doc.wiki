@@ -12,7 +12,7 @@
 ##### Lenguajes de programación:
 1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
 1. [Lenguajes de programación: CONTROL-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-CONTROL)
-1. [Lenguajes de programación: MODEL-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-MODEL)
+1. [Lenguajes de programación: MODEL (y definición-estructura de TABLAS de la Base de Datos)-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-MODEL)
 1. [Lenguajes de programación: VIEW-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-VIEW)
 1. [Lenguajes de programación: EXTRA-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/C%C3%B3digos-php-EXTRA)
 
@@ -20,19 +20,11 @@
 ---
 
 #### INSTALACION:
-1. [Instalación en windows con MySQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalaci%C3%B3n-en-windows-con-MySQL)
-1. [Instalación en windows con PostgreSQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalacion-en-windows-con-PostgreSQL)
-1. [Instalación en linux con MySQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalacion-en-linux)
-1. [Instalación en linux con PostgreSQL-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Instalacion-en-linux-con-PostgreSQL)
-1. [Instalación servidor MySQL para Windows&Mac-UNIV.SEVILLA](https://github.com/Miguel-J/eneboo/wiki/Instalacion-Servidor-MySQL-UNIV.SEVILLA)
 
 1. [FACTURASCRIPTS Instalación y configuración del servidor MySQL para Windows-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/FACTURASCRIPTS---Instalaci%C3%B3n-y-configuraci%C3%B3n)
 
 ---
 #### PARA EL USUARIO:
-1. [Introducción General Eneboo](https://github.com/Miguel-J/eneboo/wiki/%5BEneboo-Standard%5D-Introducci%C3%B3n)
-1. [Primeros pasos-ABANQ](https://github.com/Miguel-J/eneboo/wiki/Primeros-pasos-(sacado-de-ABANQ))
-1. [Primeros pasos-ENEBOO](https://github.com/Miguel-J/eneboo/wiki/%5BEneboo-Standard%5D-Primeros-pasos)
 
 ##### Informes Jasper:
 1. [Diseños de Impresión e informes. INSTALAR el enlace a Jasper Reports]( https://github.com/Miguel-J/eneboo/wiki/Dise%C3%B1os-de-Impresi%C3%B3n-e-informes.-Instalar-el-enlace-a-Jasper-Reports)
@@ -72,22 +64,12 @@
 1. [GITHUB-Como instalarlo y usarlo-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/GITHUB-COMO-INSTALARLO-Y-USARLO)
 1. [GITHUB-Como sincronizar dos Repos-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/GITHUB-COMO-SINCRONIZAR-DOS-REPOSITORIOS)
 1. [GITHUB-Uso avanzado entre repos y ramas-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/GITHUB---avanzado---repos-y-ramas)
-1. [Programación 1-Estetica de tablas-ABANQ](https://github.com/Miguel-J/eneboo/wiki/Programaci%C3%B3n-1-(sacado-de-ABANQ))
-1. [Programación 2-Formularios-ABANQ](https://github.com/Miguel-J/eneboo/wiki/Programacion-2-Formularios-&-Informes-ABANQ)
-1. [Programación 3-Estructura de los Módulos-ABANQ](https://github.com/Miguel-J/eneboo/wiki/Programacion-3-Estructura-de-los-Modulos-ABANQ)
-1. [Compilar el motor-ENEBOO-OFICIAL](https://github.com/Miguel-J/eneboo/wiki/Compilar-el-motor-(ENEBOO-OFICIAL))
-1. [Instalación de HEIDI-Gestor base de datos MySQL](https://github.com/Miguel-J/eneboo/wiki/Instalacion-HEIDI-gestor-base-de-datos-MySQL)
 
 ##### Pineboo:
-1. [Pineboo - Instalación-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Pineboo-Instalacion)
 1. [Pineboo en Windows 10- Instalación-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Pineboo-en-windows-Instalaci%C3%B3n)
-1. [Pineboo en Windows XP - Instalación-MIGUELJ](https://github.com/Miguel-J/eneboo/wiki/Pineboo-en-Windows-XP-Instalaci%C3%B3n)
 
 ---
 #### REPOSITORIOS DE ENEBOO:
-1. [código fuente del programa CORE: ](https://github.com/gestiweb/eneboo)
-1. [ENEBOO OFICIAL: pues eso, el "oficial" 100% contrastado....pero no el de menos "bugs"](https://github.com/eneboo)
-1. [KLO - MANOLO: "el más actualizado" o con "bugs" más corregidos...pero no 100% contrastados](https://github.com/klo-manolo)
 1. [Otros repositorios relacionados: ](https://github.com/Miguel-J/eneboo/wiki/REPOSITORIOS-DE-ENEBOO)
 1. [Informes Jasper listos para usar: ](https://github.com/eneboo/reports4eneboo-reports)
 
