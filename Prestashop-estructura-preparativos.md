@@ -7,3 +7,10 @@
 
 ## Prestashop-estructura-preparativos
 
+### 1. TABLAS:
+
+1. ps_category:
+1. ps_
+1. ps_supplier
+
+* 
