@@ -5,9 +5,9 @@
 
 ----
 
-Códigos php MODEL:
+Códigos php MODEL: (incluye la definición de TABLAS)
 -----------------------------
 
-**NOTA - ATENCIÓN - PAGINA EN REVISIÓN : 
+* **NOTA - ATENCIÓN - PAGINA EN REVISIÓN** : 
 
-* 
+* (incluye la definición de TABLAS)
