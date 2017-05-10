@@ -5,6 +5,7 @@
 
 ---
 
+1. [INTRODUCCION-GENERAL](https://github.com/Miguel-J/facturascripts-doc/wiki/INTRODUCCION-GENERAL)
 
 ##### Lenguajes de programación:
 1. [Lenguajes de programación: Introducción-MIGUELJ](https://github.com/Miguel-J/facturascripts-doc/wiki/Lenguajes-de-programaci%C3%B3n.-Introducci%C3%B3n)
